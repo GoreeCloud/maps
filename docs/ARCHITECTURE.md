@@ -4,5 +4,7 @@ Maps owns cartography, navigation, discovery and journeys; Locations owns person
 
 Keep source and responsibilities modular with adapters, explicit data ownership, bounded requests, fault isolation and consistent errors. UI is original, map-first, accessible and native-first; no upstream application frontend. Use verified GoreeCloud UI, Mesh, Identity, Open Sync, Wardveil and GoreeShield contracts. No competing identity or sync backend. No private infrastructure configuration. Current pure domain code intentionally has no network or persistence.
 
-Internal document revision: rev.1
-Last edited: 2026-12-14T23:15:26+00:00
+The isolated PMTiles tile-ID primitives sit behind the original maps_core.tile_index adapter; no network or archive I/O.
+
+Internal document revision: rev.2
+Last edited: 2026-12-14T23:17:53+00:00

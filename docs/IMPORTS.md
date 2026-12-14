@@ -1,6 +1,6 @@
 # Import candidates and admission
 
-No upstream source or geographic datasets have been imported.
+Only the narrow PMTiles tile-index component documented below has been imported; no geographic datasets.
 
 | Candidate | Intended responsibility | Preliminary license metadata |
 |---|---|---|
@@ -16,5 +16,8 @@ No upstream source or geographic datasets have been imported.
 
 Audit exact stable versions/commits, component files, licensing/notice obligations, transitive dependencies, security, build requirements, retained tests and resource costs before admitting any source. Evaluate Nominatim, Overture, Organic Maps, GraphHopper, Osmium, OpenTripPlanner, GDAL, OpenTopoData, CesiumJS and Mapillary/KartaView only where necessary; avoid redundant engines. Public OSM tile services are not offline/bulk distribution sources. Imagery/traffic/transit data rights and coverage require independent qualification.
 
-Internal document revision: rev.1
-Last edited: 2026-12-14T23:15:26+00:00
+## Qualified narrow import
+PMTiles tile indexing functions only, at 2a924423ca7db9a17157e5b17cb50437ac2c5f62; see [provenance](../engines/pmtiles/PROVENANCE.md). No archives or other engines imported.
+
+Internal document revision: rev.2
+Last edited: 2026-12-14T23:17:53+00:00

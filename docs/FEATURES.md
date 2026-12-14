@@ -8,5 +8,7 @@ Explore, Navigate, Journeys, Places, Traffic, Atlas, Offline, Intelligence, Map 
 
 Signature features: Journey Vault; Route Intelligence; Privacy Navigation; Family Journeys; Personal Atlas; MapGrid; Geo Intelligence; MapLens. Advanced, intelligent and local-first AI capabilities must preserve non-AI essential functions. All beyond the original foundation are unimplemented and gated.
 
-Internal document revision: rev.1
-Last edited: 2026-12-14T23:15:26+00:00
+PMTiles indexing: validated zoom/x/y to tile-ID conversion and reverse conversion, with retained upstream tests. Archive ingestion and offline map delivery remain unimplemented.
+
+Internal document revision: rev.2
+Last edited: 2026-12-14T23:17:53+00:00
