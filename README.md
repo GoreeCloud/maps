@@ -24,7 +24,9 @@ Examples are synthetic. Distances are great-circle, not road distances. No locat
 - [Imports](docs/IMPORTS.md)
 - [Security](docs/SECURITY.md)
 
-Original source is Apache-2.0; future upstream components and geographic data retain their own rights and obligations.
+Original source is Apache-2.0; imported components and geographic data retain their own rights and obligations.
 
-Internal document revision: rev.1
-Last edited: 2026-12-14T23:15:26+00:00
+A selective BSD-3-Clause PMTiles tile-index import and validated adapter are included. See [provenance](engines/pmtiles/PROVENANCE.md); no archive reader or writer is included.
+
+Internal document revision: rev.2
+Last edited: 2026-12-14T23:17:53+00:00
